@@ -2,6 +2,15 @@
 
 Dự đoán loại cây từ thông số đất và khí hậu bằng **Gaussian Naive Bayes, Random Forest và SVM-RBF**. Dự án gồm [notebook huấn luyện](btlpythonnn.ipynb) trên Kaggle và ứng dụng EXE chạy trên Windows.
 
+## Tải ứng dụng Windows
+
+Bạn có thể chọn một trong hai cách:
+
+- **[Mở trang Release v1.0.1](https://github.com/duchuyy05/crop-recommendation-system-/releases/tag/v1.0.1)**, vào **Assets** và chọn `GoiYCayTrong_Windows.zip`.
+- **[Bấm vào đây để tải ZIP trực tiếp](https://github.com/duchuyy05/crop-recommendation-system-/releases/download/v1.0.1/GoiYCayTrong_Windows.zip)**.
+
+Giải nén ZIP và mở `GoiYCayTrong.exe`. Model đã được gói sẵn, không cần cài Python hay GPU.
+
 ## Dữ liệu và đầu vào
 
 [Crop Recommendation Dataset — Kaggle](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset): **2.200 mẫu, 22 loại cây**.
@@ -26,8 +35,6 @@ Nhiễu Gaussian có độ lệch chuẩn bằng 5%, 10% hoặc 20% độ lệch
 **Nhận xét:** Naive Bayes và Random Forest nhỉnh hơn trên test gốc. SVM ổn định hơn khi nhiễu tăng: ở mức 20%, accuracy giảm **4,54 điểm phần trăm**, so với **11,77** của Naive Bayes và **12,39** của Random Forest trong phép thử này.
 
 ## Demo ứng dụng EXE
-
-[Tải ứng dụng Windows v1.0.1](https://github.com/duchuyy05/crop-recommendation-system-/releases/download/v1.0.1/GoiYCayTrong_Windows.zip), giải nén rồi mở `GoiYCayTrong.exe`. Model đã được gói sẵn, không cần cài Python hay GPU.
 
 **1. Khám phá dữ liệu:** chọn CSV, xem histogram/KDE, boxplot, thống kê và lọc theo loại cây.
 
