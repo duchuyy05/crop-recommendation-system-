@@ -1,6 +1,6 @@
 # Gợi ý cây trồng
 
-Dự đoán loại cây từ thông số đất và khí hậu bằng **Gaussian Naive Bayes, Random Forest và SVM-RBF**. Dự án gồm [notebook huấn luyện](btlpythonnn.ipynb) trên Kaggle và ứng dụng EXE chạy trên Windows.
+Dự đoán loại cây từ thông số đất và khí hậu bằng **Gaussian Naive Bayes, Random Forest và SVM-RBF**. Dự án gồm [notebook huấn luyện](https://www.kaggle.com/code/nguyenduchuy05/ltpython-nn) trên Kaggle và ứng dụng EXE chạy trên Windows.
 
 ## Tải ứng dụng Windows
 
